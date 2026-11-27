@@ -81,7 +81,7 @@
 ### 🤝 Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/krish-raina)
-- 📧 [krishraina57@gmail.com](mailto:krishraina8472@gmail.com)
+- 📧 [krishraina8472@gmail.com](mailto:krishraina8472@gmail.com)
 - 🌐 [GitHub](https://github.com/Krish-raina57)
 
 ---
